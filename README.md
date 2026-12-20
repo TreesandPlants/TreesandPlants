@@ -39,23 +39,43 @@ Hello! I'm **Parthiban**, a Computer Science and Business Systems student passio
 
 > "Great ideas grow when curiosity meets creativity."
 
----
-
-## 🛠️ Technology Ecosystem
-
-<!-- Technology badges will be expanded in the next phase -->
-
-**Languages:** Python · Java · JavaScript · SQL
-
-**Frontend:** HTML · CSS · React · Tailwind CSS
-
-**Backend:** Node.js · Express.js · Spring Boot
-
-**Database:** MySQL · PostgreSQL
-
-**Tools:** Git · GitHub · VS Code · Postman
 
 ---
+
+## 🌿 My Technology Ecosystem
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" alt="Python Java JavaScript"/>
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="HTML CSS React Tailwind CSS"/>
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" alt="Node.js Express Spring Boot"/>
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL PostgreSQL"/>
+
+### 🧰 Tools & Creative Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,threejs&theme=dark" alt="Git GitHub VS Code Postman Three.js"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**🌱 Learning continuously. Building meaningfully.**
+
+</div>
+
 
 ## 🚀 Featured Projects
 
