@@ -1,0 +1,216 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background: #071b13;
+  font-family: Arial, sans-serif;
+}
+
+#experience {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 550px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 50% 65%,
+      #164b31 0%,
+      #0b281b 45%,
+      #030d09 100%
+    );
+}
+
+#forestCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.35),
+      transparent 35%,
+      rgba(0, 0, 0, 0.5)
+    ),
+    radial-gradient(
+      ellipse,
+      transparent 25%,
+      rgba(0, 0, 0, 0.6) 100%
+    );
+}
+
+.hero-content {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  text-align: center;
+  padding: 24px;
+
+  pointer-events: none;
+}
+
+.brand-symbol {
+  font-size: 42px;
+  color: #a3e635;
+  text-shadow: 0 0 25px #10b981;
+  animation: symbolGlow 3s ease-in-out infinite alternate;
+}
+
+.eyebrow {
+  margin-top: 20px;
+  letter-spacing: 6px;
+  font-size: 11px;
+  color: #a3e6bd;
+}
+
+.hero-content h1 {
+  margin-top: 15px;
+
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 10vw, 110px);
+  letter-spacing: 8px;
+
+  color: #e8f5e9;
+
+  text-shadow:
+    0 0 15px rgba(16, 185, 129, 0.5),
+    0 0 45px rgba(16, 185, 129, 0.3);
+}
+
+.tagline {
+  margin-top: 15px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: clamp(15px, 2.5vw, 23px);
+  color: #c7e8d2;
+}
+
+.typing-container {
+  margin-top: 28px;
+  color: #a3e635;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+#enterButton {
+  pointer-events: auto;
+  cursor: pointer;
+
+  margin-top: 38px;
+  padding: 15px 30px;
+
+  border: 1px solid #10b981;
+  border-radius: 40px;
+
+  color: #e8f5e9;
+  background: rgba(16, 185, 129, 0.12);
+
+  letter-spacing: 2px;
+  font-size: 12px;
+
+  transition: 0.3s ease;
+}
+
+#enterButton:hover {
+  background: #10b981;
+  color: #071b13;
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.6);
+  transform: translateY(-3px);
+}
+
+#enterButton span {
+  margin-left: 10px;
+}
+
+.interaction-hint {
+  margin-top: 30px;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: rgba(220, 255, 230, 0.65);
+}
+
+.scene-indicator {
+  position: absolute;
+  z-index: 3;
+  bottom: 22px;
+  left: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #a3e6bd;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 12px #10b981;
+}
+
+@keyframes symbolGlow {
+  from {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+
+  to {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content h1 {
+    letter-spacing: 4px;
+  }
+
+  .eyebrow {
+    letter-spacing: 3px;
+  }
+
+  .scene-indicator {
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-symbol {
+    animation: none;
+  }
+
+  #enterButton {
+    transition: none;
+  }
+}
